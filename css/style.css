@@ -603,6 +603,20 @@ fieldset.field { border: 0; padding: 0; margin: 0; min-width: 0; }
 /* Sticky "Call Now / Get Quote" bar — phones only */
 .mobile-bar { display: none; }
 
+/* Floating "Google ★ Reviews" badge — links to the Google reviews page */
+.reviews-badge {
+  position: fixed; left: 20px; bottom: 20px; z-index: 90;
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 7px 14px 7px 8px; border-radius: 999px;
+  background: var(--white); color: var(--ink); border: 1px solid var(--silver-2); box-shadow: var(--shadow-lg);
+  font-family: var(--font-head); font-size: 1rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; text-decoration: none;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.reviews-badge:hover { color: var(--ink); transform: translateY(-2px); box-shadow: 0 28px 64px rgba(18, 19, 23, .26); }
+.reviews-badge:focus-visible { outline-color: var(--teal); border-radius: 999px; }
+.reviews-badge__g { width: 22px; height: 22px; flex: none; }
+.reviews-badge .icon { width: 15px; height: 15px; color: var(--star); }
+
 /* 11. Scroll-in animations ------------------------------------------------- */
 /* Only hide elements when JS is running (html.js), so content is never lost */
 .js [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity .7s var(--ease), transform .7s var(--ease); transition-delay: var(--delay, 0s); }
@@ -690,6 +704,7 @@ main { overflow-x: clip; }
     background: rgba(18, 19, 23, .97); border-top: 1px solid var(--ink-3); box-shadow: 0 -8px 24px rgba(0, 0, 0, .3);
   }
   .mobile-bar .btn { min-height: 50px; padding: 8px 12px; font-size: 1.1rem; }
+  .reviews-badge { left: 12px; bottom: calc(84px + env(safe-area-inset-bottom)); padding: 6px 12px 6px 7px; font-size: .95rem; }
 }
 
 @media (max-width: 420px) {
@@ -699,6 +714,6 @@ main { overflow-x: clip; }
 
 /* Print: drop decorative chrome */
 @media print {
-  .site-header, .mobile-bar, .hero__bg, .cta-banner, .lightbox { display: none !important; }
+  .site-header, .mobile-bar, .hero__bg, .cta-banner, .lightbox, .reviews-badge { display: none !important; }
   body { padding: 0; }
 }
