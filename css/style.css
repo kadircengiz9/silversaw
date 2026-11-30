@@ -459,8 +459,8 @@ p { margin: 0 0 1.1em; }
 body.no-scroll { overflow: hidden; }
 
 /* Before / after slider */
-.ba-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; max-width: 960px; margin-inline: auto; }
-.ba-card--wide { grid-column: 1 / -1; }
+/* Portrait (3:4) slider beside a landscape (4:3) one: 9fr / 16fr gives both the same height */
+.ba-grid { display: grid; grid-template-columns: 9fr 16fr; gap: 28px; max-width: 1100px; margin-inline: auto; }
 .ba-card h3 { text-transform: uppercase; margin: 18px 0 4px; }
 .ba-card p { color: var(--steel); margin: 0; font-size: 1rem; }
 .ba {
