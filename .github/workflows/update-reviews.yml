@@ -1,0 +1,38 @@
+name: Update Google reviews
+
+# Every Monday, fetch the current Google rating and review count into data/reviews.json.
+# The floating reviews badge on every page reads that file.
+on:
+  schedule:
+    - cron: "0 12 * * 1" # Mondays 12:00 UTC (7-8am in Florida)
+  workflow_dispatch: # lets you run it any time from the Actions tab
+
+permissions:
+  contents: write # commit the updated data file
+  pages: write # ask GitHub Pages to republish
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch rating and review count
+        env:
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+        run: python3 scripts/update_reviews.py
+
+      - name: Commit and publish if changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/reviews.json; then
+            echo "Review numbers unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/reviews.json
+          git commit -m "Update Google rating and review count"
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Could not request a Pages build; it will publish on the next push."

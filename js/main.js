@@ -433,6 +433,31 @@
   }
 
   /* ------------------------------------------------------------------------
+     7. GOOGLE REVIEWS BADGE
+     data/reviews.json is refreshed weekly by .github/workflows/update-reviews.yml.
+     Until it has numbers, the badge just reads "Google reviews".
+     ------------------------------------------------------------------------ */
+  function initReviewsBadge() {
+    var badge = document.querySelector(".reviews-badge");
+    if (!badge || !window.fetch) return;
+    fetch("data/reviews.json", { cache: "no-cache" })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (!data || typeof data.count !== "number" || data.count < 1) return;
+        var count = data.count.toLocaleString("en-US");
+        var label = data.count === 1 ? " Google review" : " Google reviews";
+        badge.querySelector(".reviews-badge__count").textContent = count + label;
+        if (typeof data.rating === "number") {
+          var score = badge.querySelector(".reviews-badge__score");
+          score.textContent = data.rating.toFixed(1);
+          score.hidden = false;
+          badge.setAttribute("aria-label", "Rated " + data.rating.toFixed(1) + " out of 5 from " + count + label + " (opens in a new tab)");
+        }
+      })
+      .catch(function () { /* keep the plain "Google reviews" badge */ });
+  }
+
+  /* ------------------------------------------------------------------------
      Boot
      ------------------------------------------------------------------------ */
   injectSprite();
@@ -441,4 +466,5 @@
   initGallery();
   initBeforeAfter();
   initQuoteForm();
+  initReviewsBadge();
 })();
