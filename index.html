@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Lets CSS know JavaScript is on, so scroll animations never hide content for no-JS visitors -->
+  <script>document.documentElement.classList.add("js");</script>
+
+  <!-- ===== SEO ===== -->
+  <title>Silver Saw | Handyman &amp; Construction in Brandon, Riverview &amp; Tampa Bay, FL</title>
+  <meta name="description" content="Silver Saw is a family-run handyman and construction company serving Brandon, Valrico, Riverview, FishHawk and Tampa, FL. Carpentry, bathroom and kitchen remodels, decks, flooring, painting and repairs. Free quotes — call (973) 914-5922.">
+  <meta name="keywords" content="handyman Brandon FL, handyman Riverview FL, handyman Valrico FL, handyman FishHawk FL, handyman Tampa FL, handyman Bay Shore Tampa, bathroom remodeling Brandon, deck builder Riverview, carpentry Tampa Bay, drywall repair Brandon FL">
+  <!-- TODO: update this URL if you host the site on your own domain -->
+  <link rel="canonical" href="https://silversawhandyman.github.io/">
+  <meta name="theme-color" content="#121317">
+
+  <!-- Social sharing (Facebook, iMessage, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Silver Saw | Handyman &amp; Construction in Brandon &amp; Tampa Bay">
+  <meta property="og:description" content="Family-run handyman and construction work. Free quotes, honest pricing, reliable service. Call (973) 914-5922.">
+  <meta property="og:image" content="https://silversawhandyman.github.io/images/og-image.jpg">
+  <meta property="og:url" content="https://silversawhandyman.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon (made from the Silver Saw logo) -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="images/hero.jpg">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Structured data: helps Google show your business in local results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Silver Saw",
+    "image": "https://silversawhandyman.github.io/images/logo.jpeg",
+    "logo": "https://silversawhandyman.github.io/images/logo.jpeg",
+    "url": "https://silversawhandyman.github.io/",
+    "telephone": "+1-973-914-5922",
+    "priceRange": "$$",
+    "address": { "@type": "PostalAddress", "addressLocality": "Brandon", "addressRegion": "FL", "addressCountry": "US" },
+    "areaServed": ["Brandon, FL", "Valrico, FL", "Riverview, FL", "Tampa, FL", "Bayshore, Tampa, FL", "FishHawk, FL"],
+    "description": "Family-run handyman and construction business offering home repairs, carpentry, bathroom and kitchen remodeling, decks, flooring, painting, drywall, doors and trim."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- =====================================================================
+       HEADER (shared — keep identical on every page; only aria-current changes)
+       ===================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Silver Saw — home">
+        <img src="images/logo.jpeg" alt="Silver Saw LLC logo" width="858" height="286">
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="quote.html">Get a Quote</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary btn--sm header-call" href="tel:+19739145922" aria-label="Call Silver Saw at (973) 914-5922">
+        <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+        <span class="btn-label">Call (973) 914-5922</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+        <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"></use></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== 1. HERO ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg">
+        <!-- Replace images/hero.jpg with a photo of your own work (wide, at least 1920px) -->
+        <img src="images/hero.jpg" alt="" width="1920" height="1080" fetchpriority="high">
+      </div>
+      <div class="container">
+        <div class="hero__content">
+          <p class="eyebrow" data-reveal>Family-run · Brandon, FL</p>
+          <h1 id="hero-title" data-reveal style="--delay:.08s">Quality Handyman &amp; Construction Work <span class="accent">in Brandon &amp; Tampa Bay</span></h1>
+          <p class="hero__sub" data-reveal style="--delay:.16s">From a sticking door to a full bathroom remodel, we treat every home like our own. Honest prices, clean job sites and work we're proud to put our name on.</p>
+          <div class="btn-row" data-reveal style="--delay:.24s">
+            <a class="btn btn--primary" href="quote.html">
+              Get a Free Quote
+              <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </a>
+            <a class="btn btn--ghost" href="tel:+19739145922">
+              <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+              Call (973) 914-5922
+            </a>
+          </div>
+          <ul class="hero__note" data-reveal style="--delay:.32s">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Free quotes</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Honest pricing</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Reliable service</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. TRUST STRIP ===== -->
+    <section class="trust" aria-label="Why homeowners trust Silver Saw">
+      <div class="container">
+        <ul class="trust__grid" role="list" data-reveal>
+          <li class="trust__item">
+            <span class="trust__icon"><svg class="icon" aria-hidden="true"><use href="#i-family"></use></svg></span>
+            <div><strong>Family-Run</strong><span>Owners on the job</span></div>
+          </li>
+          <li class="trust__item">
+            <span class="trust__icon"><svg class="icon" aria-hidden="true"><use href="#i-quote"></use></svg></span>
+            <div><strong>Free Quotes</strong><span>No cost, no pressure</span></div>
+          </li>
+          <li class="trust__item">
+            <span class="trust__icon"><svg class="icon" aria-hidden="true"><use href="#i-tag"></use></svg></span>
+            <div><strong>Honest Pricing</strong><span>Clear, upfront numbers</span></div>
+          </li>
+          <li class="trust__item">
+            <span class="trust__icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg></span>
+            <div><strong>Local to Tampa Bay</strong><span>Brandon &amp; nearby</span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 3. ABOUT ===== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container split">
+        <div class="split__media" data-reveal="left">
+          <!-- Replace with a photo of your family / crew at work -->
+          <img src="images/about.jpg" alt="Silver Saw craftsman cutting trim on a miter saw" width="900" height="1125" loading="lazy">
+          <div class="media-badge">
+            <svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg>
+            <div><strong>Quality First</strong><span>Done right the first time</span></div>
+          </div>
+        </div>
+        <div data-reveal="right">
+          <p class="eyebrow">About Silver Saw</p>
+          <h2 id="about-title">A family business that takes pride in every job</h2>
+          <p class="lead">Silver Saw is a family-run handyman and construction company based in Brandon, Florida. When you call us, you talk to the people who will actually do the work.</p>
+          <p>We started Silver Saw because we love building things the right way: measured twice, cut once, and finished clean. Whether it's a quick repair or a full remodel, you'll get straight answers, a fair price, and a crew that shows up when we say we will and leaves your home cleaner than we found it.</p>
+          <ul class="pill-list">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Quality Workmanship</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Honest Pricing</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Reliable Service</li>
+          </ul>
+          <a class="btn btn--dark" href="quote.html">
+            Request a Free Quote
+            <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. SERVICES ===== -->
+    <section class="section section--mist" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">What we do</p>
+          <h2 id="services-title">Handyman &amp; Construction Services</h2>
+          <p class="lead">One trusted team for the repairs, upgrades and projects on your list, big or small.</p>
+        </div>
+
+        <!-- Each "Get a quote" link pre-selects the service on the quote form -->
+        <div class="services-grid">
+          <article class="service-card" data-reveal>
+            <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-wrench"></use></svg></span>
+            <h3>Home Repairs</h3>
+            <p>Leaky fixtures, loose railings, broken hardware and that growing to-do list: handled quickly and properly.</p>
+            <a class="link-arrow" href="quote.html?service=Home%20Repairs">Get a quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+          <article class="service-card" data-reveal style="--delay:.08s">
+            <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-ruler"></use></svg></span>
+            <h3>Carpentry &amp; Woodwork</h3>
+            <p>Custom shelving, built-ins, framing and finish carpentry, cut and fitted with care.</p>
+            <a class="link-arrow" href="quote.html?service=Carpentry%20%26%20Woodwork">Get a quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+          <article class="service-card" data-reveal style="--delay:.16s">
+            <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-bath"></use></svg></span>
+            <h3>Bathroom Remodeling</h3>
+            <p>Vanities, tile, showers and fixtures. From a quick refresh to a complete bathroom makeover.</p>
+            <a class="link-arrow" href="quote.html?service=Bathroom%20Remodeling">Get a quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+          <article class="service-card" data-reveal>
+            <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-cabinet"></use></svg></span>
+            <h3>Kitchen Upgrades &amp; Cabinets</h3>
+            <p>Cabinet installation, hardware, backsplashes and upgrades that make your kitchen work better.</p>
+            <a class="link-arrow" href="quote.html?service=Kitchen%20Upgrades%20%26%20Cabinet%20Installation">Get a quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+          <article class="service-card" data-reveal style="--delay:.08s">
+            <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-deck"></use></svg></span>
+            <h3>Deck Building &amp; Repair</h3>
+            <p>New decks, board replacement and railing repair, built to handle the Florida sun and rain.</p>
+            <a class="link-arrow" href="quote.html?service=Deck%20Building%20%26%20Repair">Get a quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+          <article class="service-card" data-reveal style="--delay:.16s">
+            <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-floor"></use></svg></span>
+            <h3>Flooring Installation</h3>
+            <p>Luxury vinyl plank, laminate, tile and hardwood, laid level and finished with clean transitions.</p>
+            <a class="link-arrow" href="quote.html?service=Flooring%20Installation">Get a quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+          <article class="service-card" data-reveal>
+            <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-roller"></use></svg></span>
+            <h3>Interior &amp; Exterior Painting</h3>
+            <p>Careful prep, crisp lines and durable finishes for walls, trim, cabinets and exteriors.</p>
+            <a class="link-arrow" href="quote.html?service=Interior%20%26%20Exterior%20Painting">Get a quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+          <article class="service-card" data-reveal style="--delay:.08s">
+            <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-wall"></use></svg></span>
+            <h3>Drywall Repair</h3>
+            <p>Holes, cracks and water damage patched, textured and blended so you can't tell it was there.</p>
+            <a class="link-arrow" href="quote.html?service=Drywall%20Repair">Get a quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+          <article class="service-card" data-reveal style="--delay:.16s">
+            <span class="service-card__icon"><svg class="icon" aria-hidden="true"><use href="#i-door"></use></svg></span>
+            <h3>Doors, Trim &amp; Molding</h3>
+            <p>Interior and exterior doors, baseboards, crown molding and casing, hung and finished cleanly.</p>
+            <a class="link-arrow" href="quote.html?service=Doors%2C%20Trim%20%26%20Molding">Get a quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. HOW IT WORKS ===== -->
+    <section class="section section--dark" id="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">Simple from start to finish</h2>
+          <p class="lead">No runaround, no surprises. Here's what working with Silver Saw looks like.</p>
+        </div>
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <span class="step__num" aria-hidden="true">01</span>
+            <span class="step__icon"><svg class="icon" aria-hidden="true"><use href="#i-quote"></use></svg></span>
+            <h3>Request a Quote</h3>
+            <p>Call, text or fill out our quick form. Tell us about your project and send a few photos if you have them.</p>
+          </li>
+          <li class="step" data-reveal style="--delay:.12s">
+            <span class="step__num" aria-hidden="true">02</span>
+            <span class="step__icon"><svg class="icon" aria-hidden="true"><use href="#i-clipboard"></use></svg></span>
+            <h3>We Visit &amp; Estimate</h3>
+            <p>We come out, take measurements, talk through options and give you a clear, honest price.</p>
+          </li>
+          <li class="step" data-reveal style="--delay:.24s">
+            <span class="step__num" aria-hidden="true">03</span>
+            <span class="step__icon"><svg class="icon" aria-hidden="true"><use href="#i-hammer"></use></svg></span>
+            <h3>We Get It Done</h3>
+            <p>We show up on schedule, do quality work, keep you updated and clean up when we're finished.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== 6. WHY CHOOSE US ===== -->
+    <section class="section" id="why-us" aria-labelledby="why-title">
+      <div class="container split split--reverse">
+        <div class="split__media" data-reveal="right">
+          <!-- Replace with a photo of a finished project or your team -->
+          <img src="images/why-us.jpg" alt="Carpenter measuring lumber on a job site" width="1000" height="1250" loading="lazy">
+          <div class="media-badge">
+            <svg class="icon" aria-hidden="true"><use href="#i-tag"></use></svg>
+            <div><strong>Free Quotes</strong><span>Always, on every project</span></div>
+          </div>
+        </div>
+        <div data-reveal="left">
+          <p class="eyebrow">Why choose us</p>
+          <h2 id="why-title">The handyman you'll want to call again</h2>
+          <ul class="checklist">
+            <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><div><strong>Family-run, not a franchise</strong><span>You deal directly with the owners, from the first call to the final walkthrough.</span></div></li>
+            <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><div><strong>Free, no-pressure quotes</strong><span>We'll look at the job and give you a straight answer, with no obligation.</span></div></li>
+            <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><div><strong>Honest, upfront pricing</strong><span>Clear estimates with no hidden fees or surprise add-ons.</span></div></li>
+            <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><div><strong>Quality workmanship</strong><span>We take our time on the details, because our name is on every job.</span></div></li>
+            <li><span class="check"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span><div><strong>Reliable &amp; respectful</strong><span>We show up when we say we will, communicate clearly and clean up after ourselves.</span></div></li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn btn--dark" href="quote.html">Get a Free Quote <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7. GALLERY PREVIEW ===== -->
+    <section class="section section--mist" id="recent-work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">Recent projects</p>
+          <h2 id="work-title">See our work</h2>
+          <p class="lead">A few recent jobs from around Brandon and Tampa Bay.</p>
+        </div>
+        <!-- Placeholder photos: replace the files in images/gallery/ with your own -->
+        <div class="preview-grid">
+          <a href="gallery.html#bathrooms" data-reveal><img src="images/gallery/bathroom-1.jpg" alt="Remodeled bathroom with glass shower and double vanity (sample photo)" width="1200" height="800" loading="lazy"><span class="tag">Bathrooms</span></a>
+          <a href="gallery.html#kitchens" data-reveal style="--delay:.08s"><img src="images/gallery/kitchen-1.jpg" alt="Bright white kitchen with new cabinets and island (sample photo)" width="1200" height="800" loading="lazy"><span class="tag">Kitchens</span></a>
+          <a href="gallery.html#decks" data-reveal style="--delay:.16s"><img src="images/gallery/deck-1.jpg" alt="Wood deck with outdoor seating (sample photo)" width="1200" height="800" loading="lazy"><span class="tag">Decks</span></a>
+          <a href="gallery.html#carpentry" data-reveal><img src="images/gallery/carpentry-1.jpg" alt="Exposed wood beams and custom carpentry (sample photo)" width="1200" height="800" loading="lazy"><span class="tag">Carpentry</span></a>
+          <a href="gallery.html#painting" data-reveal style="--delay:.08s"><img src="images/gallery/painting-2.jpg" alt="Exterior house painting in progress (sample photo)" width="1200" height="800" loading="lazy"><span class="tag">Painting</span></a>
+          <a href="gallery.html#kitchens" data-reveal style="--delay:.16s"><img src="images/gallery/kitchen-2.jpg" alt="Modern kitchen with stainless appliances (sample photo)" width="1200" height="800" loading="lazy"><span class="tag">Kitchens</span></a>
+        </div>
+        <div class="center" data-reveal>
+          <a class="btn btn--dark" href="gallery.html">View Full Gallery <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 8. TESTIMONIALS =====
+         PLACEHOLDERS: replace the quotes, names and towns below with real customer reviews,
+         then delete the <span class="placeholder-tag"> lines. -->
+    <section class="section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">Testimonials</p>
+          <h2 id="reviews-title">What our neighbors say</h2>
+        </div>
+        <div class="reviews">
+          <figure class="review" data-reveal>
+            <span class="placeholder-tag">Placeholder review</span>
+            <div class="stars" role="img" aria-label="5 out of 5 stars">
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"></use></svg><svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"></use></svg><svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"></use></svg><svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"></use></svg><svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"></use></svg>
+            </div>
+            <blockquote>"Replace this with a real review. Example: They rebuilt our back deck and it looks better than we imagined. On time, on budget, and super easy to work with."</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">A</span><div><strong>Customer Name</strong><span>Brandon, FL · Deck Repair</span></div></figcaption>
+          </figure>
+          <figure class="review" data-reveal style="--delay:.1s">
+            <span class="placeholder-tag">Placeholder review</span>
+            <div class="stars" role="img" aria-label="5 out of 5 stars">
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"></use></svg><svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"></use></svg><svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"></use></svg><svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"></use></svg><svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"></use></svg>
+            </div>
+            <blockquote>"Replace this with a real review. Example: Fair quote, great communication and beautiful work on our bathroom. You can tell it's a family business that cares."</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">B</span><div><strong>Customer Name</strong><span>Riverview, FL · Bathroom Remodel</span></div></figcaption>
+          </figure>
+          <figure class="review" data-reveal style="--delay:.2s">
+            <span class="placeholder-tag">Placeholder review</span>
+            <div class="stars" role="img" aria-label="5 out of 5 stars">
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"></use></svg><svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"></use></svg><svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"></use></svg><svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"></use></svg><svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"></use></svg>
+            </div>
+            <blockquote>"Replace this with a real review. Example: Called about a few small repairs and they knocked out the whole list in a day. Honest, reliable and very tidy."</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">C</span><div><strong>Customer Name</strong><span>Valrico, FL · Home Repairs</span></div></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 9. SERVICE AREA ===== -->
+    <section class="section section--mist" id="service-area" aria-labelledby="area-title">
+      <div class="container area">
+        <div data-reveal="left">
+          <p class="eyebrow">Service area</p>
+          <h2 id="area-title">Proudly serving Brandon &amp; Tampa Bay</h2>
+          <p class="lead">We're based in Brandon and work throughout eastern Hillsborough County and Tampa.</p>
+          <ul class="town-list">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>Brandon, FL</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>Valrico, FL</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>Riverview, FL</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>FishHawk, FL</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>Tampa (Bay Shore)</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>Nearby communities</li>
+          </ul>
+          <p class="travel-note">
+            <svg class="icon" aria-hidden="true"><use href="#i-truck"></use></svg>
+            <span><strong>Bigger project farther away?</strong> We travel a couple of hours for larger jobs. <a href="tel:+19739145922" style="color:var(--aqua)">Give us a call</a> and let's talk.</span>
+          </p>
+        </div>
+        <div class="map-wrap" data-reveal="right">
+          <iframe
+            title="Map of Brandon, Florida, the center of the Silver Saw service area"
+            src="https://maps.google.com/maps?q=Brandon,+FL&amp;t=&amp;z=10&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 10. FINAL CTA ===== -->
+    <section class="cta-banner" aria-labelledby="cta-title">
+      <img class="cta-banner__bg" src="images/cta-bg.jpg" alt="" width="1920" height="840" loading="lazy">
+      <div class="container cta-banner__inner">
+        <div data-reveal>
+          <p class="eyebrow">Free estimates</p>
+          <h2 id="cta-title">Ready to start your project?</h2>
+          <p>Tell us what you need and we'll get back to you within 24 hours with a free, honest quote.</p>
+        </div>
+        <div class="btn-row" data-reveal style="--delay:.1s">
+          <a class="btn btn--primary" href="quote.html">Get a Free Quote <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          <a class="btn btn--ghost" href="tel:+19739145922"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>Call (973) 914-5922</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER (shared — keep identical on every page)
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo.jpeg" alt="Silver Saw LLC logo" width="858" height="286" loading="lazy">
+        <p>Family-run handyman &amp; construction. Quality workmanship, honest pricing and reliable service across Tampa Bay.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="quote.html">Get a Quote</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Service Area</h3>
+        <ul class="footer-links">
+          <li>Brandon &amp; Valrico</li>
+          <li>Riverview &amp; FishHawk</li>
+          <li>Tampa (Bay Shore)</li>
+          <li>Bigger jobs: we travel</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Call or Text</h3>
+        <a class="footer-phone" href="tel:+19739145922"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>(973) 914-5922</a>
+        <p style="margin-top:14px">Free quotes on every project.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Silver Saw. All rights reserved.</p>
+      <p>Brandon, FL · Serving Tampa Bay</p>
+    </div>
+  </footer>
+
+  <!-- Sticky action bar (phones only) -->
+  <div class="mobile-bar">
+    <a class="btn btn--ghost" href="tel:+19739145922"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>Call Now</a>
+    <a class="btn btn--primary" href="quote.html">Get Quote</a>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

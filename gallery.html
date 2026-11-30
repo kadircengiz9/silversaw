@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js");</script>
+
+  <!-- ===== SEO ===== -->
+  <title>Project Gallery | Silver Saw Handyman, Brandon &amp; Riverview FL</title>
+  <meta name="description" content="See bathroom remodels, kitchen upgrades, carpentry, decks, painting and home repairs by Silver Saw, a family-run handyman serving Brandon, Riverview, Valrico, FishHawk and Tampa, FL.">
+  <meta name="keywords" content="handyman Brandon FL gallery, bathroom remodel Riverview FL, deck builder Brandon FL, kitchen cabinets Valrico, painting contractor Tampa, carpentry FishHawk">
+  <link rel="canonical" href="https://silversawhandyman.github.io/gallery.html">
+  <meta name="theme-color" content="#121317">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Project Gallery | Silver Saw">
+  <meta property="og:description" content="Recent handyman and construction projects around Brandon and Tampa Bay.">
+  <meta property="og:image" content="https://silversawhandyman.github.io/images/og-image.jpg">
+  <meta property="og:url" content="https://silversawhandyman.github.io/gallery.html">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- HEADER (shared) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Silver Saw — home">
+        <img src="images/logo.jpeg" alt="Silver Saw LLC logo" width="858" height="286">
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="quote.html">Get a Quote</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--primary btn--sm header-call" href="tel:+19739145922" aria-label="Call Silver Saw at (973) 914-5922">
+        <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+        <span class="btn-label">Call (973) 914-5922</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+        <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"></use></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== PAGE BANNER ===== -->
+    <section class="banner" aria-labelledby="page-title">
+      <img class="banner__bg" src="images/banner-gallery.jpg" alt="" width="1920" height="720">
+      <div class="container">
+        <ol class="breadcrumb" aria-label="Breadcrumb">
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Gallery</li>
+        </ol>
+        <h1 id="page-title" data-reveal>Our Work</h1>
+        <p data-reveal style="--delay:.1s">Bathrooms, kitchens, carpentry, decks, painting and repairs from homes around Brandon and Tampa Bay. Tap any photo to see it larger.</p>
+      </div>
+    </section>
+
+    <!-- ===== FILTERABLE GALLERY =====
+         HOW TO ADD / SWAP PHOTOS
+         1. Put your photo in images/gallery/ (about 1200px wide is plenty).
+         2. Copy one <figure class="g-item"> block below.
+         3. Set data-category to one of: bathrooms, kitchens, carpentry, decks, painting, repairs
+         4. Update href (full-size image), src, alt text, data-title and data-cat.
+         The current photos are SAMPLE stock photos: replace them with your own projects. -->
+    <section class="section" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 id="gallery-title" class="sr-only">Project photos</h2>
+
+        <div class="filters" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="bathrooms" aria-pressed="false">Bathrooms</button>
+          <button class="filter-btn" type="button" data-filter="kitchens" aria-pressed="false">Kitchens</button>
+          <button class="filter-btn" type="button" data-filter="carpentry" aria-pressed="false">Carpentry</button>
+          <button class="filter-btn" type="button" data-filter="decks" aria-pressed="false">Decks</button>
+          <button class="filter-btn" type="button" data-filter="painting" aria-pressed="false">Painting</button>
+          <button class="filter-btn" type="button" data-filter="repairs" aria-pressed="false">Repairs</button>
+        </div>
+        <p id="gallery-status" class="sr-only" aria-live="polite"></p>
+
+        <div class="masonry">
+          <!-- Bathrooms -->
+          <figure class="g-item" data-category="bathrooms">
+            <a class="g-link" href="images/gallery/bathroom-1.jpg" data-title="Walk-in Shower &amp; Double Vanity" data-cat="Bathrooms">
+              <img src="images/gallery/bathroom-1.jpg" alt="Bathroom with glass walk-in shower and double vanity (sample photo)" width="1200" height="800" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Bathrooms</span><strong>Walk-in Shower &amp; Double Vanity</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="kitchens">
+            <a class="g-link" href="images/gallery/kitchen-3.jpg" data-title="Quartz Countertops &amp; Pendants" data-cat="Kitchens">
+              <img src="images/gallery/kitchen-3.jpg" alt="Kitchen island with quartz countertop and pendant lights (sample photo)" width="1200" height="1800" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Kitchens</span><strong>Quartz Countertops &amp; Pendants</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="decks">
+            <a class="g-link" href="images/gallery/deck-1.jpg" data-title="Backyard Deck &amp; Seating" data-cat="Decks">
+              <img src="images/gallery/deck-1.jpg" alt="Backyard wood deck with outdoor seating (sample photo)" width="1200" height="900" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Decks</span><strong>Backyard Deck &amp; Seating</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="carpentry">
+            <a class="g-link" href="images/gallery/carpentry-1.jpg" data-title="Exposed Beams &amp; Loft" data-cat="Carpentry">
+              <img src="images/gallery/carpentry-1.jpg" alt="Interior with exposed wood beams and loft carpentry (sample photo)" width="1200" height="1800" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Carpentry</span><strong>Exposed Beams &amp; Loft</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="painting">
+            <a class="g-link" href="images/gallery/painting-1.jpg" data-title="Interior Wall Painting" data-cat="Painting">
+              <img src="images/gallery/painting-1.jpg" alt="Paint roller applying blue paint to a wall (sample photo)" width="1200" height="838" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Painting</span><strong>Interior Wall Painting</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="repairs">
+            <a class="g-link" href="images/gallery/repair-1.jpg" data-title="Fixture &amp; Hardware Repair" data-cat="Repairs">
+              <img src="images/gallery/repair-1.jpg" alt="Cordless drill on a work surface during a home repair (sample photo)" width="1200" height="711" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Repairs</span><strong>Fixture &amp; Hardware Repair</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="kitchens">
+            <a class="g-link" href="images/gallery/kitchen-1.jpg" data-title="White Shaker Kitchen" data-cat="Kitchens">
+              <img src="images/gallery/kitchen-1.jpg" alt="White kitchen with new cabinets, island and pendant lights (sample photo)" width="1200" height="800" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Kitchens</span><strong>White Shaker Kitchen</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="bathrooms">
+            <a class="g-link" href="images/gallery/bathroom-3.jpg" data-title="Classic Bathroom Refresh" data-cat="Bathrooms">
+              <img src="images/gallery/bathroom-3.jpg" alt="Bright bathroom with checkered floor tile (sample photo)" width="1200" height="1799" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Bathrooms</span><strong>Classic Bathroom Refresh</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="painting">
+            <a class="g-link" href="images/gallery/painting-2.jpg" data-title="Exterior House Painting" data-cat="Painting">
+              <img src="images/gallery/painting-2.jpg" alt="Painters on ladders painting a home's exterior siding (sample photo)" width="1200" height="800" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Painting</span><strong>Exterior House Painting</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="carpentry">
+            <a class="g-link" href="images/gallery/carpentry-3.jpg" data-title="Herringbone Wood Floor" data-cat="Carpentry">
+              <img src="images/gallery/carpentry-3.jpg" alt="Living room with herringbone hardwood floor (sample photo)" width="1200" height="1800" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Carpentry</span><strong>Herringbone Wood Floor</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="decks">
+            <a class="g-link" href="images/gallery/deck-2.jpg" data-title="Indoor-Outdoor Deck" data-cat="Decks">
+              <img src="images/gallery/deck-2.jpg" alt="Wood deck flowing out from an open living space (sample photo)" width="1200" height="800" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Decks</span><strong>Indoor-Outdoor Deck</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="repairs">
+            <a class="g-link" href="images/gallery/repair-2.jpg" data-title="Detail Repair Work" data-cat="Repairs">
+              <img src="images/gallery/repair-2.jpg" alt="Craftsman using a tool on a detailed repair (sample photo)" width="1200" height="800" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Repairs</span><strong>Detail Repair Work</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="bathrooms">
+            <a class="g-link" href="images/gallery/bathroom-2.jpg" data-title="Freestanding Tub Remodel" data-cat="Bathrooms">
+              <img src="images/gallery/bathroom-2.jpg" alt="Modern bathroom with freestanding soaking tub (sample photo)" width="1200" height="801" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Bathrooms</span><strong>Freestanding Tub Remodel</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="kitchens">
+            <a class="g-link" href="images/gallery/kitchen-4.jpg" data-title="Modern Cabinet Install" data-cat="Kitchens">
+              <img src="images/gallery/kitchen-4.jpg" alt="Modern kitchen with dark cabinets and wood paneling (sample photo)" width="1200" height="1310" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Kitchens</span><strong>Modern Cabinet Install</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="painting">
+            <a class="g-link" href="images/gallery/painting-3.jpg" data-title="Accent Wall Color" data-cat="Painting">
+              <img src="images/gallery/painting-3.jpg" alt="Living room with a deep green painted accent wall (sample photo)" width="1200" height="675" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Painting</span><strong>Accent Wall Color</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="carpentry">
+            <a class="g-link" href="images/gallery/carpentry-2.jpg" data-title="Custom Woodworking" data-cat="Carpentry">
+              <img src="images/gallery/carpentry-2.jpg" alt="Close-up of hands shaping wood (sample photo)" width="1200" height="1800" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Carpentry</span><strong>Custom Woodworking</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="repairs">
+            <a class="g-link" href="images/gallery/repair-3.jpg" data-title="Porch &amp; Exterior Repairs" data-cat="Repairs">
+              <img src="images/gallery/repair-3.jpg" alt="Two-story home with front porch after exterior repairs (sample photo)" width="1200" height="800" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Repairs</span><strong>Porch &amp; Exterior Repairs</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="decks">
+            <a class="g-link" href="images/gallery/deck-3.jpg" data-title="Wraparound Deck" data-cat="Decks">
+              <img src="images/gallery/deck-3.jpg" alt="Wood home with a wraparound deck (sample photo)" width="1200" height="675" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Decks</span><strong>Wraparound Deck</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="bathrooms">
+            <a class="g-link" href="images/gallery/bathroom-4.jpg" data-title="Floating Vanity Upgrade" data-cat="Bathrooms">
+              <img src="images/gallery/bathroom-4.jpg" alt="Floating wood vanity with vessel sinks (sample photo)" width="1200" height="1800" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Bathrooms</span><strong>Floating Vanity Upgrade</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="kitchens">
+            <a class="g-link" href="images/gallery/kitchen-2.jpg" data-title="Kitchen Refresh" data-cat="Kitchens">
+              <img src="images/gallery/kitchen-2.jpg" alt="Kitchen with white cabinets and stainless steel appliances (sample photo)" width="1200" height="797" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Kitchens</span><strong>Kitchen Refresh</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="painting">
+            <a class="g-link" href="images/gallery/painting-4.jpg" data-title="Room Repaint" data-cat="Painting">
+              <img src="images/gallery/painting-4.jpg" alt="Painters prepping and painting a bright room (sample photo)" width="1200" height="800" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Painting</span><strong>Room Repaint</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="carpentry">
+            <a class="g-link" href="images/gallery/carpentry-4.jpg" data-title="Plank Flooring Install" data-cat="Carpentry">
+              <img src="images/gallery/carpentry-4.jpg" alt="Hallway with newly installed wood plank flooring (sample photo)" width="1200" height="1800" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Carpentry</span><strong>Plank Flooring Install</strong></figcaption>
+            </a>
+          </figure>
+          <figure class="g-item" data-category="repairs">
+            <a class="g-link" href="images/gallery/repair-4.jpg" data-title="Exterior Fixture Repair" data-cat="Repairs">
+              <img src="images/gallery/repair-4.jpg" alt="Tradesman in hard hat working on an exterior fixture (sample photo)" width="1200" height="801" loading="lazy">
+              <span class="g-zoom" aria-hidden="true"><svg class="icon"><use href="#i-zoom"></use></svg></span>
+              <figcaption class="g-caption"><span>Repairs</span><strong>Exterior Fixture Repair</strong></figcaption>
+            </a>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BEFORE / AFTER =====
+         To use your own: replace the -before / -after files in images/gallery/
+         (same size and framing works best, e.g. 1200x800). -->
+    <section class="section section--mist" aria-labelledby="ba-title">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">Before &amp; after</p>
+          <h2 id="ba-title">See the difference</h2>
+          <p class="lead">Drag the slider to compare. (Sample images: swap in your own before &amp; after shots.)</p>
+        </div>
+        <div class="ba-grid">
+          <div class="ba-card" data-reveal>
+            <div class="ba">
+              <img src="images/gallery/ba-bathroom-after.jpg" alt="After: finished bathroom remodel (sample)" width="1200" height="800" loading="lazy">
+              <img class="ba__before" src="images/gallery/ba-bathroom-before.jpg" alt="Before: dated bathroom (sample)" width="1200" height="800" loading="lazy">
+              <span class="ba__handle" aria-hidden="true"></span>
+              <span class="ba__label ba__label--before" aria-hidden="true">Before</span>
+              <span class="ba__label ba__label--after" aria-hidden="true">After</span>
+              <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Compare bathroom before and after">
+            </div>
+            <h3>Bathroom Remodel</h3>
+            <p>New glass shower, double vanity and modern fixtures.</p>
+          </div>
+          <div class="ba-card" data-reveal style="--delay:.1s">
+            <div class="ba">
+              <img src="images/gallery/ba-kitchen-after.jpg" alt="After: updated kitchen (sample)" width="1200" height="800" loading="lazy">
+              <img class="ba__before" src="images/gallery/ba-kitchen-before.jpg" alt="Before: dated kitchen (sample)" width="1200" height="800" loading="lazy">
+              <span class="ba__handle" aria-hidden="true"></span>
+              <span class="ba__label ba__label--before" aria-hidden="true">Before</span>
+              <span class="ba__label ba__label--after" aria-hidden="true">After</span>
+              <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Compare kitchen before and after">
+            </div>
+            <h3>Kitchen Upgrade</h3>
+            <p>New cabinets, island, lighting and hardware.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta-banner" aria-labelledby="cta-title">
+      <img class="cta-banner__bg" src="images/cta-bg.jpg" alt="" width="1920" height="840" loading="lazy">
+      <div class="container cta-banner__inner">
+        <div data-reveal>
+          <p class="eyebrow">Your project could be next</p>
+          <h2 id="cta-title">Like what you see? Get a free quote.</h2>
+          <p>Tell us about your project and we'll get back to you within 24 hours.</p>
+        </div>
+        <div class="btn-row" data-reveal style="--delay:.1s">
+          <a class="btn btn--primary" href="quote.html">Get a Free Quote <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          <a class="btn btn--ghost" href="tel:+19739145922"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>Call (973) 914-5922</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX (opened by js/main.js) -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project photo viewer" hidden>
+    <span class="lb-counter" aria-live="polite"></span>
+    <button class="lb-btn lb-close" type="button" aria-label="Close photo viewer"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Previous photo"><svg class="icon" aria-hidden="true"><use href="#i-chevronLeft"></use></svg></button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" src="" alt="">
+      <figcaption class="lightbox__caption"><strong class="lightbox__title"></strong><span class="lightbox__cat"></span></figcaption>
+    </figure>
+    <button class="lb-btn lb-next" type="button" aria-label="Next photo"><svg class="icon" aria-hidden="true"><use href="#i-chevronRight"></use></svg></button>
+  </div>
+
+  <!-- FOOTER (shared) -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo.jpeg" alt="Silver Saw LLC logo" width="858" height="286" loading="lazy">
+        <p>Family-run handyman &amp; construction. Quality workmanship, honest pricing and reliable service across Tampa Bay.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="quote.html">Get a Quote</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Service Area</h3>
+        <ul class="footer-links">
+          <li>Brandon &amp; Valrico</li>
+          <li>Riverview &amp; FishHawk</li>
+          <li>Tampa (Bay Shore)</li>
+          <li>Bigger jobs: we travel</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Call or Text</h3>
+        <a class="footer-phone" href="tel:+19739145922"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>(973) 914-5922</a>
+        <p style="margin-top:14px">Free quotes on every project.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Silver Saw. All rights reserved.</p>
+      <p>Brandon, FL · Serving Tampa Bay</p>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="btn btn--ghost" href="tel:+19739145922"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>Call Now</a>
+    <a class="btn btn--primary" href="quote.html">Get Quote</a>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
