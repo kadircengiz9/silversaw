@@ -95,11 +95,10 @@
           <form id="quote-form" action="https://formspree.io/f/mqpqvgre" method="POST" novalidate>
             <!-- Email subject line you'll receive -->
             <input type="hidden" name="_subject" value="New quote request: Silver Saw website">
-            <!-- Spam trap: real people never see or fill this -->
-            <div class="hp-field" aria-hidden="true">
-              <label for="gotcha">Leave this empty</label>
-              <input type="text" id="gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
-            </div>
+            <!-- Spam trap (Formspree "_gotcha"): bots fill it, people never see it.
+                 display:none (not just off-screen) so browser autofill can't fill it,
+                 otherwise Formspree silently drops the real customer's request. -->
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
 
             <div class="form-grid">
               <div class="field">
@@ -284,6 +283,7 @@
     <a class="btn btn--primary" href="#quote-form">Get Quote</a>
   </div>
 
-  <script src="js/main.js" defer></script>
+  <!-- ?v= forces browsers to fetch the latest script; bump it when main.js changes -->
+  <script src="js/main.js?v=2" defer></script>
 </body>
 </html>
