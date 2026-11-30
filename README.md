@@ -18,8 +18,9 @@ images/        All images (gallery photos in images/gallery/)
    doesn't accept files; customers are asked to text photos instead.
 2. **Testimonials**: removed from the home page until real reviews are available.
    To bring the section back, restore it from git history (commit 3892dcc) with real reviews.
-3. **Hours**: `quote.html`, contact card. Update the hours and delete the
-   `placeholder-inline` line.
+3. **Hours**: shown in `quote.html` (contact card) and listed for Google in the
+   `openingHoursSpecification` structured data in `index.html`. Change both together.
+6. **SEO files**: `robots.txt` and `sitemap.xml`. Add any new page to `sitemap.xml`.
 4. **Photos**: everything in `images/gallery/` is a stock **sample** photo with
    a "SAMPLE PHOTO" label. Replace each one with your own, keeping the same file name
    (or edit the `<figure class="g-item">` blocks in `gallery.html`). The
