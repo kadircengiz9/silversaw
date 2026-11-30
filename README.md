@@ -26,7 +26,7 @@ images/        All images (gallery photos in images/gallery/)
    `ba-*-before.jpg` / `ba-*-after.jpg` pairs are for the before/after sliders.
    `hero.jpg`, `about.jpg`, `why-us.jpg`, `cta-bg.jpg` and `banner-*.jpg` are
    stock photos from Unsplash (free to use). Swap them for your own when you can.
-5. **Domain**: if you use your own domain, update the `canonical` / `og:` URLs
+5. **Domain**: the site is live at https://silversawtampa.com (DNS on Cloudflare, `CNAME` file in the repo). If the domain changes, update the `canonical` / `og:` URLs
    at the top of each page and the URLs in the structured data in `index.html`.
 
 ## Hosting on GitHub Pages
