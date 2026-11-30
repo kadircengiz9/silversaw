@@ -20,7 +20,8 @@ OUT_FILE = Path(__file__).resolve().parent.parent / "data" / "reviews.json"
 
 
 def main() -> None:
-    key = os.environ.get("GOOGLE_PLACES_API_KEY")
+    # Strip whitespace and any byte-order mark that can sneak in when the secret is set from Windows.
+    key = (os.environ.get("GOOGLE_PLACES_API_KEY") or "").strip().lstrip("﻿").strip()
     if not key:
         sys.exit("GOOGLE_PLACES_API_KEY is not set (add it under the repo's Settings > Secrets > Actions).")
 
