@@ -16,8 +16,8 @@ images/        All images (gallery photos in images/gallery/)
 1. **Quote form**: connected to Formspree (form ID `mqpqvgre`, set in the form's
    `action` in `quote.html`). There's no photo upload because the free Formspree plan
    doesn't accept files; customers are asked to text photos instead.
-2. **Testimonials**: `index.html`, section 8. Replace the 3 placeholder reviews
-   and delete the `placeholder-tag` lines.
+2. **Testimonials**: removed from the home page until real reviews are available.
+   To bring the section back, restore it from git history (commit 3892dcc) with real reviews.
 3. **Hours**: `quote.html`, contact card. Update the hours and delete the
    `placeholder-inline` line.
 4. **Photos**: everything in `images/gallery/` is a stock **sample** photo with
