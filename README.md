@@ -13,10 +13,9 @@ images/        All images (gallery photos in images/gallery/)
 
 ## Before going live: replace these
 
-1. **Quote form**: in `quote.html`, replace `YOUR_FORM_ID` in
-   `action="https://formspree.io/f/YOUR_FORM_ID"` with your Formspree form ID
-   (free account at formspree.io). Until then the form shows a "call us" message.
-   File uploads need a paid Formspree plan. On the free plan, remove the photo field.
+1. **Quote form**: connected to Formspree (form ID `mqpqvgre`, set in the form's
+   `action` in `quote.html`). There's no photo upload because the free Formspree plan
+   doesn't accept files; customers are asked to text photos instead.
 2. **Testimonials**: `index.html`, section 8. Replace the 3 placeholder reviews
    and delete the `placeholder-tag` lines.
 3. **Hours**: `quote.html`, contact card. Update the hours and delete the

@@ -84,19 +84,15 @@
       <div class="container quote-layout">
 
         <!-- ===== QUOTE FORM =====
-             ▼▼▼ CONNECT THE FORM (free) ▼▼▼
-             1. Create a free account at https://formspree.io and click "New Form".
-             2. Copy your form ID (looks like "xayzabcd").
-             3. Replace YOUR_FORM_ID in the action URL below with it.
-             Note: Formspree's free plan doesn't accept file uploads. Photo uploads
-             need a paid plan; on the free plan the other fields still send fine
-             if you delete the photo upload field.
-             ▲▲▲ ---------------------------------------------------------- ▲▲▲ -->
+             Submissions go to Formspree (form ID: mqpqvgre), which emails them to you.
+             To use a different form, change the ID at the end of the action URL below.
+             Photo uploads were removed because Formspree's free plan doesn't accept files;
+             customers are asked to text photos instead. -->
         <div class="card form-card" data-reveal>
           <h2>Tell us about your project</h2>
           <p class="hint" style="margin-bottom:28px">Fields marked <span class="req">*</span> are required.</p>
 
-          <form id="quote-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" enctype="multipart/form-data" novalidate>
+          <form id="quote-form" action="https://formspree.io/f/mqpqvgre" method="POST" novalidate>
             <!-- Email subject line you'll receive -->
             <input type="hidden" name="_subject" value="New quote request: Silver Saw website">
             <!-- Spam trap: real people never see or fill this -->
@@ -162,16 +158,13 @@
                 </div>
               </fieldset>
 
-              <div class="field field--full">
-                <label for="photos">Photo Upload <span class="hint">(optional)</span></label>
-                <div class="upload">
-                  <input type="file" id="photos" name="photos" accept="image/*" multiple aria-describedby="photos-hint photos-error">
-                  <span class="upload__icon"><svg class="icon" aria-hidden="true"><use href="#i-upload"></use></svg></span>
-                  <span class="upload__text"><strong>Add photos of your project</strong><span class="hint" id="photos-hint">Tap to choose or drag &amp; drop · images up to 10 MB each</span></span>
-                </div>
-                <span class="field-error" id="photos-error" aria-live="polite"></span>
-              </div>
             </div>
+
+            <!-- Photos: the free Formspree plan has no file uploads, so ask for a text instead -->
+            <p class="travel-note" style="margin-top:24px">
+              <svg class="icon" aria-hidden="true"><use href="#i-message"></use></svg>
+              <span><strong>Have photos of the project?</strong> After you submit, text them to <a href="sms:+19739145922" style="color:var(--aqua)">(973) 914-5922</a>. They help us give you a more accurate quote.</span>
+            </p>
 
             <div class="form-actions">
               <button class="btn btn--primary btn--block" type="submit">
