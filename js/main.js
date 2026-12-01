@@ -95,9 +95,26 @@
       window.addEventListener("resize", function () { if (window.innerWidth > 960) setOpen(false); });
     }
 
-    // Add a shadow once the page is scrolled
+    // Add a shadow once the page is scrolled. On phones, also slide the header
+    // away while scrolling down (more screen for the page, like a full-screen
+    // view) and bring it back as soon as the visitor scrolls up.
     if (header) {
-      var onScroll = function () { header.classList.toggle("is-scrolled", window.scrollY > 10); };
+      var phone = window.matchMedia("(max-width: 720px)");
+      var lastY = window.scrollY;
+      var onScroll = function () {
+        var y = window.scrollY;
+        header.classList.toggle("is-scrolled", y > 10);
+        var menuOpen = nav && nav.classList.contains("is-open");
+        if (!phone.matches || menuOpen || y <= header.offsetHeight || header.contains(document.activeElement)) {
+          header.classList.remove("is-hidden");
+        } else if (y > lastY + 6) {
+          header.classList.add("is-hidden");
+        } else if (y < lastY - 6) {
+          header.classList.remove("is-hidden");
+        }
+        if (Math.abs(y - lastY) > 6) lastY = y;
+      };
+      header.addEventListener("focusin", function () { header.classList.remove("is-hidden"); });
       onScroll();
       window.addEventListener("scroll", onScroll, { passive: true });
     }
