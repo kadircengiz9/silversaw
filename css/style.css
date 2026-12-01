@@ -70,6 +70,7 @@ body {
      theme-color), so body is dark to match the header; the white page
      background lives on <main> instead. */
   background: var(--ink);
+  padding-top: calc(var(--header-h) + 1px + env(safe-area-inset-top)); /* room for the fixed header (+1px border) */
   -webkit-font-smoothing: antialiased;
 }
 main { background: var(--white); }
@@ -168,8 +169,10 @@ p { margin: 0 0 1.1em; }
 
 /* 5. Header & navigation --------------------------------------------------- */
 .site-header {
-  position: sticky; top: 0; z-index: 100;
-  /* Solid (not see-through) so iOS Safari tints the status bar to match it */
+  /* Fixed (not sticky) and solid: iOS 26 Safari takes the status-bar color from
+     fixed elements, so this keeps the top of the screen dark like the header.
+     body gets matching padding-top so content starts below it. */
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
   background: var(--ink);
   padding-top: env(safe-area-inset-top);
   border-bottom: 1px solid var(--ink-3);
