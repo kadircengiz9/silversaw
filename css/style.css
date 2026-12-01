@@ -57,7 +57,9 @@
 
 /* 2. Base / reset ---------------------------------------------------------- */
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 16px); -webkit-text-size-adjust: 100%; }
+/* Dark html background: on iPhone the page runs edge to edge (viewport-fit=cover),
+   so the status-bar area and overscroll match the dark header instead of showing white. */
+html { background: var(--ink); scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + env(safe-area-inset-top) + 16px); -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   font-family: var(--font-body);
@@ -163,12 +165,11 @@ p { margin: 0 0 1.1em; }
 /* 5. Header & navigation --------------------------------------------------- */
 .site-header {
   position: sticky; top: 0; z-index: 100;
-  background: rgba(18, 19, 23, .97);
+  /* Solid (not see-through) so iOS Safari tints the status bar to match it */
+  background: var(--ink);
+  padding-top: env(safe-area-inset-top);
   border-bottom: 1px solid var(--ink-3);
   transition: box-shadow .25s;
-}
-@supports (backdrop-filter: blur(8px)) {
-  .site-header { background: rgba(18, 19, 23, .96); backdrop-filter: saturate(140%) blur(10px); }
 }
 .site-header.is-scrolled { box-shadow: 0 8px 30px rgba(0, 0, 0, .35); }
 .header-inner { display: flex; align-items: center; gap: 24px; height: var(--header-h); }
@@ -427,7 +428,8 @@ p { margin: 0 0 1.1em; }
 /* Lightbox */
 .lightbox {
   position: fixed; inset: 0; z-index: 500; display: flex; align-items: center; justify-content: center;
-  background: rgba(10, 11, 14, .94); padding: 64px 72px;
+  background: rgba(10, 11, 14, .94);
+  padding: calc(64px + env(safe-area-inset-top)) 72px calc(64px + env(safe-area-inset-bottom));
   opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s;
 }
 .lightbox[hidden] { display: none; }
@@ -444,7 +446,7 @@ p { margin: 0 0 1.1em; }
 }
 .lb-btn:hover { background: var(--aqua); color: var(--ink); }
 .lb-btn .icon { width: 26px; height: 26px; }
-.lb-close { top: 16px; right: 16px; }
+.lb-close { top: calc(16px + env(safe-area-inset-top)); right: 16px; }
 .lb-prev { left: 16px; top: 50%; transform: translateY(-50%); }
 .lb-next { right: 16px; top: 50%; transform: translateY(-50%); }
 .lb-counter { position: absolute; top: 28px; left: 24px; color: var(--silver); font-family: var(--font-head); letter-spacing: .1em; font-size: 1.1rem; }
@@ -689,8 +691,8 @@ main { overflow-x: clip; }
   .cta-banner__inner .btn-row { width: 100%; }
   .cta-banner__inner .btn { flex: 1 1 100%; }
   .footer-grid { grid-template-columns: 1fr; gap: 32px; }
-  .lightbox { padding: 64px 12px 96px; }
-  .lb-prev, .lb-next { top: auto; bottom: 22px; transform: none; }
+  .lightbox { padding: calc(64px + env(safe-area-inset-top)) 12px calc(96px + env(safe-area-inset-bottom)); }
+  .lb-prev, .lb-next { top: auto; bottom: calc(22px + env(safe-area-inset-bottom)); transform: none; }
   .lb-prev { left: calc(50% - 64px); }
   .lb-next { right: calc(50% - 64px); }
 
