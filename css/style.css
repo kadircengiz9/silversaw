@@ -66,9 +66,13 @@ body {
   font-size: 1.0625rem;
   line-height: 1.65;
   color: var(--text);
-  background: var(--white);
+  /* iOS 26 Safari tints the status bar from the body background (it ignores
+     theme-color), so body is dark to match the header; the white page
+     background lives on <main> instead. */
+  background: var(--ink);
   -webkit-font-smoothing: antialiased;
 }
+main { background: var(--white); }
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--teal); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: var(--teal-dark); }
